@@ -30,7 +30,7 @@
 | 原始目录 | `Java/29HotelManagement` |
 | 早期聚合仓库 | [`Java-Demo`](https://github.com/YuZhangWang/Java-Demo) |
 | 独立仓库 | [`JavaHotelManagement`](https://github.com/YuZhangWang/JavaHotelManagement) |
-| 配套博客 | [Hotel Management](https://yuzhang.wang/project-java-hotel-management/) |
+| 配套博客 | [Hotel Management](https://yuzhang.wang/273-java-hotel-management/) |
 
 ## 目录结构
 
@@ -133,7 +133,7 @@ public void ExpandRooms(int Row, int Column)
 
 ## 相关文章
 
-- 博客文章：[Hotel Management](https://yuzhang.wang/project-java-hotel-management/)
+- 博客文章：[Hotel Management](https://yuzhang.wang/273-java-hotel-management/)
 - GitHub 仓库：[JavaHotelManagement](https://github.com/YuZhangWang/JavaHotelManagement)
 - 项目总览：[YuZhangWang 的项目档案](https://yuzhang.wang/project/)
 
